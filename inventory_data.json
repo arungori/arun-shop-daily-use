@@ -1,0 +1,96 @@
+{
+    "products": [
+        {
+            "product_id": "001",
+            "product_name": "rice",
+            "category": "Groceries",
+            "quantity": 44,
+            "purchase_price": 65.0,
+            "selling_price": 110.0,
+            "purchase_date": "2026-05-27",
+            "created_at": "2026-05-27 11:04:44"
+        },
+        {
+            "product_id": "001",
+            "product_name": "rice",
+            "category": "Groceries",
+            "quantity": 45,
+            "purchase_price": 65.0,
+            "selling_price": 110.0,
+            "purchase_date": "2026-05-27",
+            "created_at": "2026-05-27 11:05:42"
+        },
+        {
+            "product_id": "002",
+            "product_name": "oil",
+            "category": "Groceries",
+            "quantity": 75,
+            "purchase_price": 89.0,
+            "selling_price": 170.0,
+            "purchase_date": "2026-05-27",
+            "created_at": "2026-05-27 11:07:14"
+        },
+        {
+            "product_id": "003",
+            "product_name": "soap",
+            "category": "Groceries",
+            "quantity": 82,
+            "purchase_price": 20.0,
+            "selling_price": 65.0,
+            "purchase_date": "2026-05-27",
+            "created_at": "2026-05-27 11:08:43"
+        },
+        {
+            "product_id": "004",
+            "product_name": "surf",
+            "category": "Groceries",
+            "quantity": 105,
+            "purchase_price": 90.0,
+            "selling_price": 170.0,
+            "purchase_date": "2026-05-25",
+            "created_at": "2026-05-27 11:10:12"
+        }
+    ],
+    "sales": [
+        {
+            "sale_id": "S001",
+            "product_id": "001",
+            "product_name": "rice",
+            "quantity": 1,
+            "unit_price": 110.0,
+            "total_amount": 110.0,
+            "sale_date": "2026-05-27",
+            "recorded_at": "2026-05-27 11:10:38"
+        },
+        {
+            "sale_id": "S002",
+            "product_id": "002",
+            "product_name": "oil",
+            "quantity": 15,
+            "unit_price": 170.0,
+            "total_amount": 2550.0,
+            "sale_date": "2026-05-27",
+            "recorded_at": "2026-05-27 11:26:41"
+        },
+        {
+            "sale_id": "S003",
+            "product_id": "003",
+            "product_name": "soap",
+            "quantity": 18,
+            "unit_price": 65.0,
+            "total_amount": 1170.0,
+            "sale_date": "2026-05-27",
+            "recorded_at": "2026-05-27 11:27:08"
+        },
+        {
+            "sale_id": "S004",
+            "product_id": "004",
+            "product_name": "surf",
+            "quantity": 45,
+            "unit_price": 170.0,
+            "total_amount": 7650.0,
+            "sale_date": "2026-05-27",
+            "recorded_at": "2026-05-27 11:27:34"
+        }
+    ]
+}
